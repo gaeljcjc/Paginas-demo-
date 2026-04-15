@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica Dental Sonrisa Perfecta</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f8fb;
+  color: #333;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: white;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav h2 {
+  color: #0a74da;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin-left: 20px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero h1 {
+  font-size: 2.8em;
+}
+
+.hero p {
+  margin-top: 15px;
+  font-size: 1.2em;
+}
+
+.btn {
+  background: #0a74da;
+  color: white;
+  padding: 15px 25px;
+  margin-top: 20px;
+  display: inline-block;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #095ab0;
+}
+
+/* SERVICIOS */
+.services {
+  padding: 60px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 200px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* TESTIMONIOS */
+.testimonials {
+  background: #0a74da;
+  color: white;
+  padding: 60px;
+  text-align: center;
+}
+
+/* ANIMACIONES */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 1s;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h2>Sonrisa Perfecta</h2>
+  <div>
+    <a href="#">Inicio</a>
+    <a href="#">Servicios</a>
+    <a href="#">Contacto</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero fade-in">
+  <div class="hero-text">
+    <h1>Tu mejor sonrisa empieza hoy</h1>
+    <p>Atención profesional, rápida y sin dolor</p>
+    <a class="btn" href="https://wa.me/5215523237930">Agendar cita</a>
+  </div>
+  <img src="img/dentista.jpg" style="width:400px; border-radius:15px;">>
+</section>
+
+<!-- SERVICIOS -->
+<section class="services fade-in">
+  <h2>Nuestros Servicios</h2>
+  <div class="cards">
+    <div class="card">Limpieza</div>
+    <div class="card">Blanqueamiento</div>
+    <div class="card">Ortodoncia</div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonials fade-in">
+  <h2>Lo que dicen nuestros pacientes</h2>
+  <p>"Excelente atención y resultados increíbles"</p>
+</section>
+
+<!-- WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/5215523237930">💬</a>
+
+<script>
+const elements = document.querySelectorAll('.fade-in');
+
+window.addEventListener('scroll', () => {
+  elements.forEach(el => {
+    const position = el.getBoundingClientRect().top;
+    if(position < window.innerHeight - 100){
+      el.classList.add('visible');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
